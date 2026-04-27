@@ -1,0 +1,11 @@
+streamlit==1.55.0
+streamlit-webrtc==0.63.11
+opencv-python==4.11.0.86
+mediapipe==0.10.33
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.1
+SpeechRecognition==3.14.3
+av==14.4.0
+pydub==0.25.1
+fpdf2==2.8.3
